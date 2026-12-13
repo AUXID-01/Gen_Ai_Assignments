@@ -1,0 +1,18 @@
+{
+  "name": "ayush-assignment-2-interview-evaluator",
+  "version": "1.0.0",
+  "description": "AI Interview Feedback System built with Express and LangChain",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/runTests.js",
+    "test:live": "node tests/runTests.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10"
+  }
+}
