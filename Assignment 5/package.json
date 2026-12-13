@@ -1,0 +1,19 @@
+{
+  "name": "ayush-assignment-5-expense-assistant",
+  "version": "1.0.0",
+  "description": "AI Smart Expense Assistant with deterministic JS calculations and multi-tool LangChain agent",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/runTests.js",
+    "test:live": "node tests/runTests.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10",
+    "zod": "^4.3.6"
+  }
+}
