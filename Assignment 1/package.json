@@ -1,0 +1,16 @@
+{
+  "name": "ayush-assignment-1-customer-support",
+  "version": "1.0.0",
+  "description": "AI Customer Support Assistant built with Express and the Google GenAI SDK",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/runTests.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
