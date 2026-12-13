@@ -1,0 +1,19 @@
+{
+  "name": "ayush-assignment-3-career-research",
+  "version": "1.0.0",
+  "description": "AI Career Research Assistant using LangChain createAgent and Tavily Search",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/runTests.js",
+    "test:live": "node tests/runTests.js --live"
+  },
+  "dependencies": {
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "^1.6.10"
+  }
+}
